@@ -14,6 +14,10 @@ main{max-width:880px;margin:0 auto;padding:24px 20px 48px}
 h2{font-size:1.3rem;margin:24px 0 16px}
 .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .app{background:#1f222b;border:1px solid #2e3240;border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.app .head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.app .head h3{margin:0}
+.icon{width:56px;height:56px;border-radius:14px;flex:none;background:#2e3240}
+.shot{width:100%;max-height:420px;object-fit:contain;border-radius:10px;background:#111318;margin-bottom:14px}
 .app h3{margin:0 0 6px;font-size:1.15rem}
 .app p{margin:0 0 16px;color:#b8bccb;flex:1}
 .app a{color:#9fc3ff}
@@ -33,18 +37,21 @@ footer a{color:#9fc3ff}
 <h2>Mes applis</h2>
 <div class="apps">
 <div class="app">
-<h3>Mots en Duo</h3>
+<div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/VV6yjpltUxYIaAnQh_8lq-I_TTYz_QTOjW-QtVVL7B0DGIhN9syaIoheaD2EU70afzv16CBKWHKiHvSrjUtC=s192-rw" alt="Logo Mots en Duo" width="56" height="56"><h3>Mots en Duo</h3></div>
+<img class="shot" src="https://play-lh.googleusercontent.com/edAroAdXTiyOqsPU9i1R2h3iEDF3JgKJXzFkue0mQ66V7rJeL5-D6nMucOyNCt83kbv_EVMYQb1OpnkWl2FcOA=w600-rw" alt="Capture d'écran de Mots en Duo" loading="lazy">
 <p>Jeu de lettres stratégique en français : duels en ligne contre des amis, des joueurs aléatoires ou l'IA, sur un plateau de 15×15 cases.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.retrojeux.motsenduo">Voir sur Google Play</a>
 <div class="links"><a href="Retro-Studio/">Page du jeu</a> · <a href="Retro-Studio/privacy.html">Confidentialité</a></div>
 </div>
 <div class="app">
-<h3>Leo Atlas</h3>
+<div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphbaQmX0vHeoHOc8TYMYAD4bn9FfZOo70LqqYBIO2waZb1NGoeTcpH_nweq88kptazj7xdFNMpyxzKMyUlKdwVxvgt5M1to=s192-rw" alt="Logo Leo Atlas" width="56" height="56"><h3>Leo Atlas</h3></div>
+<img class="shot" src="https://play-lh.googleusercontent.com/pcsb/AEecphYJoJbqjPgIAGilQAUv0j_SfPDqyML-_Takz9ZdFC49u0Dkm9PnEFMPSsPFbmMnWTlqiwlRQEnYn823eZK9hPYLe8ulP_4=w600-rw" alt="Capture d'écran de Leo Atlas" loading="lazy">
 <p>Carte interactive et guide pour explorer la ville, repérer les lieux et ne rien manquer.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.retrojeux.leo">Voir sur Google Play</a>
 </div>
 <div class="app">
-<h3>Mini golf</h3>
+<div class="head"><svg class="icon" viewBox="0 0 56 56" aria-label="Logo Mini golf"><rect width="56" height="56" rx="14" fill="#3f9d4b"/><line x1="24" y1="12" x2="24" y2="40" stroke="#fff" stroke-width="3"/><path d="M25 12 L40 17 L25 22 Z" fill="#e8453c"/><ellipse cx="24" cy="42" rx="8" ry="3" fill="#1d3b21"/><circle cx="38" cy="40" r="4" fill="#fff"/></svg><h3>Mini golf</h3></div>
+<img class="shot" src="minigolf.webp" alt="Capture d'écran du mini golf" loading="lazy">
 <p>Un mini golf coloré avec boosters, rampes, loopings et obstacles mobiles.</p>
 <span class="soon">Bientôt disponible</span>
 </div>
